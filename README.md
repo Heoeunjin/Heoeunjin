@@ -30,5 +30,5 @@
 <h2>Tech Stack</h2>
 
 <p>
-  <img src="./tech-stack.svg" alt="Languages: JavaScript, TypeScript | Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS | Data &amp; Communication: Zustand, React Query, Axios, WebSocket, STOMP, SSE | Tools: Figma, Git, GitHub, Jira" width="100%" />
+  <img src="./tech-stack1.svg" alt="Languages: JavaScript, TypeScript | Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS | Data &amp; Communication: Zustand, React Query, Axios, WebSocket, STOMP, SSE | Tools: Figma, Git, GitHub, Jira" width="100%" />
 </p>
