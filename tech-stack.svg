@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="199.5" viewBox="0 0 800 133" role="img" aria-labelledby="title desc">
+<title id="title">Tech Stack</title>
+<desc id="desc">Languages: JavaScript, TypeScript. Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS. Data and Communication: Zustand, React Query, Axios, WebSocket, STOMP, SSE. Tools: Figma, Git, GitHub, Jira.</desc>
+<style>.header{fill:#fff}.body{fill:#f6f8fa}.line{stroke:#d0d7de}.heading{fill:#24292f}@media(prefers-color-scheme:dark){.header{fill:#0d1117}.body{fill:#161b22}.line{stroke:#30363d}.heading{fill:#e6edf3}}</style>
+<rect class="header" width="800" height="32" fill="#ffffff"/>
+<rect class="body" y="32" width="800" height="101" fill="#f6f8fa"/>
+<rect class="line" x="0.5" y="0.5" width="799" height="132" fill="none" stroke="#d0d7de"/>
+<path class="line" d="M0 32.5H800" stroke="#d0d7de"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text class="heading" x="80.0" y="20.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#24292f">Languages</text>
+<rect x="34.0" y="56.0" width="92" height="24" rx="2" fill="#F7DF1E"/>
+<text x="80.0" y="68.0" dominant-baseline="central" text-anchor="middle" fill="#222222" font-weight="700" font-size="12">JavaScript</text>
+<rect x="33.0" y="85.0" width="94" height="24" rx="2" fill="#3178C6"/>
+<text x="80.0" y="97.0" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">TypeScript</text>
+<path class="line" d="M160.5 0V133" stroke="#d0d7de"/>
+<text class="heading" x="272.0" y="20.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#24292f">Frontend</text>
+<rect x="204.0" y="41.5" width="61" height="24" rx="2" fill="#20232A"/>
+<text x="234.5" y="53.5" dominant-baseline="central" text-anchor="middle" fill="#61DAFB" font-weight="700" font-size="12">React</text>
+<rect x="270.0" y="41.5" width="70" height="24" rx="2" fill="#181818"/>
+<text x="305.0" y="53.5" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">Next.js</text>
+<rect x="206.5" y="70.5" width="69" height="24" rx="2" fill="#C8411F"/>
+<text x="241.0" y="82.5" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">HTML5</text>
+<rect x="280.5" y="70.5" width="57" height="24" rx="2" fill="#1572B6"/>
+<text x="309.0" y="82.5" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">CSS3</text>
+<rect x="218.0" y="99.5" width="108" height="24" rx="2" fill="#0E7490"/>
+<text x="272.0" y="111.5" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">Tailwind CSS</text>
+<path class="line" d="M384.5 0V133" stroke="#d0d7de"/>
+<text class="heading" x="504.0" y="20.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#24292f">Data &amp; Communication</text>
+<rect x="409.5" y="41.5" width="78" height="24" rx="2" fill="#655247"/>
+<text x="448.5" y="53.5" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">Zustand</text>
+<rect x="492.5" y="41.5" width="106" height="24" rx="2" fill="#C93448"/>
+<text x="545.5" y="53.5" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">React Query</text>
+<rect x="422.5" y="70.5" width="60" height="24" rx="2" fill="#5A29E4"/>
+<text x="452.5" y="82.5" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">Axios</text>
+<rect x="487.5" y="70.5" width="98" height="24" rx="2" fill="#38536A"/>
+<text x="536.5" y="82.5" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">WebSocket</text>
+<rect x="442.0" y="99.5" width="71" height="24" rx="2" fill="#526174"/>
+<text x="477.5" y="111.5" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">STOMP</text>
+<rect x="518.0" y="99.5" width="48" height="24" rx="2" fill="#536779"/>
+<text x="542.0" y="111.5" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">SSE</text>
+<path class="line" d="M624.5 0V133" stroke="#d0d7de"/>
+<text class="heading" x="712.0" y="20.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#24292f">Tools</text>
+<rect x="656.0" y="56.0" width="64" height="24" rx="2" fill="#333333"/>
+<text x="688.0" y="68.0" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">Figma</text>
+<rect x="725.0" y="56.0" width="43" height="24" rx="2" fill="#C63F2D"/>
+<text x="746.5" y="68.0" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">Git</text>
+<rect x="651.5" y="85.0" width="70" height="24" rx="2" fill="#181717"/>
+<text x="686.5" y="97.0" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">GitHub</text>
+<rect x="726.5" y="85.0" width="46" height="24" rx="2" fill="#0052CC"/>
+<text x="749.5" y="97.0" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="12">Jira</text>
+</g>
+</svg>
