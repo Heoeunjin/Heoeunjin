@@ -13,5 +13,5 @@
   <li>사용자 서비스 및 관리자 시스템 구축</li>
   <li>인증, 결제, 외부 API 연동 및 서비스 운영</li>
 </ul><h2>Tech Stack</h2><p>
-  <img src="./tech-stack-v5.svg" alt="Languages: JavaScript, TypeScript | Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS | Data &amp; Communication: Zustand, React Query, Axios, WebSocket, STOMP, SSE | Tools: Figma, Git, GitHub, Jira" width="100%" />
+  <img src="./tech-stack.svg" alt="Languages: JavaScript, TypeScript | Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS | Data &amp; Communication: Zustand, React Query, Axios, WebSocket, STOMP, SSE | Tools: Figma, Git, GitHub, Jira" width="100%" />
 </p>
