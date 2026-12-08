@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="26" viewBox="0 0 190 26" role="img" aria-labelledby="title">
+  <title id="title">huhej0315@gmail.com</title>
+  <rect width="190" height="26" rx="4" fill="#545B66"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="9" y="7.5" width="15" height="11" rx="1.5"/>
+    <path d="m10 9 6.5 5 6.5-5"/>
+  </g>
+  <text x="32" y="17" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="12">huhej0315@gmail.com</text>
+</svg>
