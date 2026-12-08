@@ -3,9 +3,13 @@
 </p><p>
   React와 Next.js를 중심으로 웹 서비스를 개발합니다.<br />
   화면 설계부터 개발, 배포, 운영까지 서비스 전반을 경험하고 있습니다.
-</p><p>
-  <a href="mailto:huhej0315@gmail.com"><img src="https://img.shields.io/badge/huhej0315%40gmail.com-545B66?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="huhej0315@gmail.com" /></a>
-</p><h2>Experience</h2><p>
+</p>
+<p>
+  <a href="mailto:huhej0315@gmail.com">
+    <img src="./email.svg" alt="huhej0315@gmail.com" />
+  </a>
+</p>
+<h2>Experience</h2><p>
   <strong>TeamBrain</strong> · Frontend Developer<br />
   <sub>2025.09 — Present</sub>
 </p><ul>
